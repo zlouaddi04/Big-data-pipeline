@@ -1,0 +1,6 @@
+kafka-python
+pandas
+pyarrow
+great_expectations
+psycopg2-binary
+pyspark
